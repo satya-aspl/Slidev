@@ -1,0 +1,22 @@
+# Ignore specific markdown file
+bcv.md
+
+# Node.js dependencies
+node_modules/
+
+# Build output and caches
+.dist/
+.cache/
+
+# Environment and local configuration
+.env
+.env.*
+
+# VS Code workspace settings
+.vscode/
+
+# Slidev generated files
+.slides/
+
+# Optional markdown slides (if you don't want them tracked)
+# slides.md
